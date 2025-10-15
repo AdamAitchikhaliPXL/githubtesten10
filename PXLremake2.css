@@ -1,0 +1,23 @@
+body{
+    background-color: #F1F0F1;
+}
+
+h1{
+    background-color: #000000;
+    color: #F1F0F1;
+    font-family: Arial B, sans-serif;
+
+    padding: 25px;
+    padding-bottom: 25px;
+}
+h2{
+    color: #505050;
+    font-family: Arial B, sans-serif;
+    border-bottom: 3px solid;
+    border-color: #58A518;
+    margin-top: 40px;
+}
+
+p, li{
+    font-family: Arial, sans-serif;
+}

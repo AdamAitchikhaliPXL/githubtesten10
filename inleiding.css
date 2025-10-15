@@ -1,0 +1,19 @@
+* {
+    font-family: Verdana, Arial, sans-serif;
+}
+body {
+    background-color: #000000;
+}
+p.cirkel {
+    color: #ffffff;
+    padding: 50px;
+    margin: 50px;
+    border: 1px solid #ffffff;
+    border-radius: 25px;
+}
+p:hover {
+    background-color: #ffffff;
+    color: #f69006;
+    border: 1px solid #f69006;
+}
+

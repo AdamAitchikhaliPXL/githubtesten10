@@ -1,0 +1,93 @@
+/* Algemene stijlen */
+* {
+    font-family: Verdana, sans-serif;
+    box-sizing: border-box; /* handig voor padding en borders */
+}
+
+/* Koppen */
+h1 {
+    font-size: 44px;
+}
+
+/* Links */
+a {
+    color: inherit;
+    text-decoration: none; /* optioneel: verwijdert onderlijn */
+}
+
+a:hover {
+    color: #051D62;
+    font-weight: 700;
+}
+
+/* Afbeeldingen */
+img {
+    width: 250px;
+    border: 2px solid #000000; /* border correct gespecificeerd */
+    border-radius: 5px; /* optioneel: licht afgeronde hoeken */
+}
+
+/* Header */
+header {
+    padding: 20px; /* binnenmarge */
+    background-color: rgba(0,0,0,0.8);
+    color: #ffffff;
+}
+
+/* Navigatie */
+nav {
+    padding: 20px;
+    background-color: rgba(255,255,255,0.5);
+}
+
+nav ul {
+    list-style: none; /* verwijdert bullets */
+    margin: 0;
+    padding: 0;
+}
+
+/* Main content */
+main {
+    width: 1000px;
+    margin: 0 auto; /* centreert horizontaal */
+}
+
+main section {
+    padding: 20px;       /* binnenmarge */
+    margin: 50px 0;      /* buitenmarge boven en onder */
+    border-radius: 10px;
+}
+
+/* Festival secties */
+.pukkelpop {
+    background-color: rgba(241,84,217,0.5);
+    color: #ffffff;
+}
+
+.rockwerchter {
+    background-color: rgba(115,68,106,0.5);
+    color: #ffffff;
+}
+
+.tomorrowland {
+    background-color: rgba(115,68,106,0.5);
+    color: #ffffff;
+}
+
+.graspop {
+    background-color: rgba(20,15,8,0.5);
+    color: #ffffff;
+}
+
+.bastionfestival {
+    background-color: rgba(242,235,255,0.5); /* correcte RGB-waarden */
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    background-color: rgba(0,0,0,0.8);
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}

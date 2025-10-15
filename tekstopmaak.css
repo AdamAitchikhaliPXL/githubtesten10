@@ -1,0 +1,38 @@
+* {
+    font-family: Verdana, Arial, sans-serif;
+}
+body {
+    background-color: #ffffff;
+}
+p {
+    color: #000000;
+    padding: 50px;
+    margin: 50px ;
+    border: 1px solid #1b1b1b;
+    border-radius: 25px;
+}
+
+#vetgedrukte-tekst  {
+    color: #009dff;
+
+}
+
+#blauwe-achtergrond {
+    color: #15e018;
+
+}
+
+#rechthoek {
+    color: #f69006;
+
+}
+
+#tekst-onderlijnd {
+    color: #56d317;
+
+}
+
+#cirkel {
+    color: #12ba08;
+
+}
